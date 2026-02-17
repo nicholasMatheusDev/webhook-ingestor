@@ -1,0 +1,18 @@
+services:
+  webhook-ingestor:
+    build: .
+    container_name: webhook-ingestor
+    environment:
+      PORT: 3000
+      DATABASE_URL: file:./data/dev.db
+      WORKER_ENABLED: "true"
+      WORKER_INTERVAL_MS: 2000
+      WORKER_BATCH_SIZE: 10
+      PROCESSING_STALE_MS: 30000
+    ports:
+      - "3000:3000"
+    volumes:
+      - webhook_ingestor_data:/app/prisma/data
+
+volumes:
+  webhook_ingestor_data:

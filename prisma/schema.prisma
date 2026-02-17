@@ -1,0 +1,27 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Event {
+  id             String      @id @default(uuid())
+  source         String
+  idempotencyKey String?
+  payloadJson    String
+  payloadHash    String
+  status         String      @default("RECEIVED")
+  attempts       Int         @default(0)
+  nextRetryAt    DateTime?
+  lastError      String?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+
+  @@unique([source, idempotencyKey])
+  @@unique([source, payloadHash])
+  @@index([status, nextRetryAt])
+  @@index([updatedAt])
+}

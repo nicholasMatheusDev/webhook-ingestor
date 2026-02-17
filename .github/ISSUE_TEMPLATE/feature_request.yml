@@ -1,0 +1,36 @@
+name: Feature request
+about: Sugira uma melhoria para o webhook-ingestor.
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descreva claramente a proposta e o valor para o produto.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: Qual dor atual essa feature resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Como você imagina a solução?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Quais alternativas já foram avaliadas?
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
+      description: Lista objetiva de condições para considerar a feature pronta.
+      placeholder: |
+        - [ ] Critério 1
+        - [ ] Critério 2

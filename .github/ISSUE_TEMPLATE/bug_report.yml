@@ -1,0 +1,45 @@
+name: Bug report
+about: Reporte um comportamento incorreto no webhook-ingestor.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar. Preencha os dados para facilitar reprodução.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumo
+      description: O que aconteceu?
+      placeholder: Descreva o erro observado.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Enviar webhook ...
+        2. Consultar evento ...
+        3. Ver erro ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      placeholder: O que deveria acontecer?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão/Commit
+      placeholder: ex.: main@abc123
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs/Métricas relevantes
+      description: Cole trechos de logs JSON e/ou métricas.
+      render: shell
