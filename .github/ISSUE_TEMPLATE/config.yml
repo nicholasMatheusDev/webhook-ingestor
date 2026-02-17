@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Perguntas gerais
-    url: https://github.com/SEU_USUARIO/webhook-ingestor/discussions
+    url: https://github.com/nicholasMatheusDev/webhook-ingestor/discussions
     about: Use Discussions para dúvidas que não são bugs/feature requests.

@@ -1,10 +1,8 @@
 # webhook-ingestor
 
-[![CI](https://github.com/YOUR_USER/webhook-ingestor/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USER/webhook-ingestor/actions/workflows/ci.yml)
+[![CI](https://github.com/nicholasMatheusDev/webhook-ingestor/actions/workflows/ci.yml/badge.svg)](https://github.com/nicholasMatheusDev/webhook-ingestor/actions/workflows/ci.yml)
 
 Node.js + Fastify microservice for webhook ingestion with idempotency, asynchronous processing, retry/backoff and observability.
-
-> Replace `YOUR_USER` in the badge URL with the real repository owner.
 
 ## Project goal
 

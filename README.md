@@ -1,10 +1,8 @@
 # webhook-ingestor
 
-[![CI](https://github.com/SEU_USUARIO/webhook-ingestor/actions/workflows/ci.yml/badge.svg)](https://github.com/SEU_USUARIO/webhook-ingestor/actions/workflows/ci.yml)
+[![CI](https://github.com/nicholasMatheusDev/webhook-ingestor/actions/workflows/ci.yml/badge.svg)](https://github.com/nicholasMatheusDev/webhook-ingestor/actions/workflows/ci.yml)
 
 Microserviço Node.js + Fastify para ingestão de webhooks com idempotência, processamento assíncrono, retry/backoff e observabilidade.
-
-> Atualize `SEU_USUARIO` no badge para o owner real do repositório.
 
 PT-BR: `README.md` | EN: `README.en.md`
 
